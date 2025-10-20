@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\pages\\listpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\pages\\listpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\tempcollections\\tempcollections\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6295C332-E519-474A-8F2D-604011B15EFA}|TempCollections\\TempCollections.csproj|solutionrelative:tempcollections\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "TempCollections\\Pages\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "TempCollections\\Pages\\UserFormPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:28:39.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "TempCollections\\Pages\\UserFormPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\UserFormPage.xaml",
+              "RelativeToolTip": "TempCollections\\Pages\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T08:28:19.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TempCollections\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TempCollections\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:40:03.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\User.cs",
+              "RelativeDocumentMoniker": "TempCollections\\User.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\User.cs",
+              "RelativeToolTip": "TempCollections\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:53:52.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\ListPage.xaml.cs",
+              "RelativeDocumentMoniker": "TempCollections\\Pages\\ListPage.xaml.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\ListPage.xaml.cs",
+              "RelativeToolTip": "TempCollections\\Pages\\ListPage.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T07:55:34.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "TempCollections\\AssemblyInfo.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\AssemblyInfo.cs",
+              "RelativeToolTip": "TempCollections\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:52:21.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListPage.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\ListPage.xaml",
+              "RelativeDocumentMoniker": "TempCollections\\Pages\\ListPage.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\Pages\\ListPage.xaml",
+              "RelativeToolTip": "TempCollections\\Pages\\ListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T07:48:41.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TempCollections\\MainWindow.xaml",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\TempCollections\\TempCollections\\MainWindow.xaml",
+              "RelativeToolTip": "TempCollections\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T07:40:09.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
